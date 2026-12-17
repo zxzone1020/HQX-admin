@@ -1,0 +1,34 @@
+# Node
+node_modules/
+dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Maven
+target/
+**/target/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads
+uploads/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Generated analysis outputs
+outputs/
+
+# Frontend build output (vite -> spring static)
+mars-starter/src/main/resources/static/
